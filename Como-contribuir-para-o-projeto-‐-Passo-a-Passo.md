@@ -25,7 +25,7 @@
 
   9.6. Para acessar a branch main do reopsitório original, digite: `git remote add upstream url-do-repositório-original`
 
-  9.7. Ainda no terminal, para atualiza o repositório da sua branch ativa com o repositório original, digite: `git fetch upstream`
+  9.7. Para atualiza o repositório da sua branch ativa com o repositório original, digite: `git fetch upstream`
 
 10. Com tudo atualizado, se necessário, repita os passos 7, 8 e 9.
 11. Cria uma PR com uma descrição clara do que foi feito
