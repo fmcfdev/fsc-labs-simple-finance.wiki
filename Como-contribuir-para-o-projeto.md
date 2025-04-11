@@ -1,4 +1,5 @@
-### Passo a passo
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/seu-usuario/seu-repositorio)
 
 1. Faça um fork do repositório acessando [fsc-labs-simple-finance](https://github.com/fmcfdev/fsc-labs-simple-finance) para a branch main do seu repositório
 2. No seu terminal, certifique que esteja na branch main: `git switch main` ou `git checkout main`
